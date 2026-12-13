@@ -1,4 +1,4 @@
-AI Smart Data Analytics Platform
+I Smart Data Analytics Platform
 
 Project Overview
 
