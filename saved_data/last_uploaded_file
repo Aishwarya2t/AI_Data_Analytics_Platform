@@ -1,0 +1,9 @@
+OrderID,Category,Sales,Quantity,City
+101,Electronics,25000,2,Pune
+102,Clothing,15000,3,Mumbai
+103,Food,10000,5,Nanded
+104,Furniture,20000,1,Pune
+105,Electronics,,2,Mumbai
+106,Clothing,15000,3,Nanded
+106,Clothing,15000,3,Nanded
+107,Food,12000,4,Pune
